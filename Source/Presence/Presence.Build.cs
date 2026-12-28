@@ -21,10 +21,14 @@ public class Presence : ModuleRules
 			"Slate"
 		});
 
-		PrivateDependencyModuleNames.AddRange(new string[] { });
+		PrivateDependencyModuleNames.AddRange(new string[] {
+			"SlateCore"
+		});
 
 		PublicIncludePaths.AddRange(new string[] {
 			"Presence",
+			"Presence/Gameplay",
+			"Presence/Menu",
 			"Presence/Variant_Horror",
 			"Presence/Variant_Horror/UI",
 			"Presence/Variant_Shooter",

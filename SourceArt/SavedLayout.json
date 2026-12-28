@@ -1,0 +1,3876 @@
+[
+  {
+    "label": "Floor_Entry",
+    "class": "StaticMeshActor",
+    "loc": [
+      90.0,
+      157.5,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.16,
+      3.51,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ceil_Entry",
+    "class": "StaticMeshActor",
+    "loc": [
+      90.0,
+      157.5,
+      306.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.16,
+      3.51,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Floor_Corridor",
+    "class": "StaticMeshActor",
+    "loc": [
+      750.0,
+      237.5,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      11.76,
+      1.91,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ceil_Corridor",
+    "class": "StaticMeshActor",
+    "loc": [
+      750.0,
+      237.5,
+      306.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      11.76,
+      1.91,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Floor_Kitchen",
+    "class": "StaticMeshActor",
+    "loc": [
+      385.0,
+      -30.0,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.16,
+      4.16,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ceil_Kitchen",
+    "class": "StaticMeshActor",
+    "loc": [
+      435.0,
+      -30.0,
+      306.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.16,
+      4.16,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Floor_Salon",
+    "class": "StaticMeshActor",
+    "loc": [
+      505.0,
+      555.0,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.56,
+      5.16,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ceil_Salon",
+    "class": "StaticMeshActor",
+    "loc": [
+      505.0,
+      555.0,
+      306.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.56,
+      5.16,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Floor_Bedroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      820.0,
+      -40.0,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.86,
+      4.36,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ceil_Bedroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      820.0,
+      -40.0,
+      306.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.86,
+      4.36,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Floor_Bathroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      475.0,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.36,
+      3.56,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ceil_Bathroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      475.0,
+      306.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.36,
+      3.56,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Entry_West",
+    "class": "StaticMeshActor",
+    "loc": [
+      0.0,
+      157.5,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      3.15,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Entry_South_L",
+    "class": "StaticMeshActor",
+    "loc": [
+      18.0,
+      0.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.36,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Entry_South_R",
+    "class": "StaticMeshActor",
+    "loc": [
+      162.0,
+      0.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.36,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Entry_South_Top",
+    "class": "StaticMeshActor",
+    "loc": [
+      90.0,
+      0.0,
+      262.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.08,
+      0.18,
+      0.75
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Entry_North",
+    "class": "StaticMeshActor",
+    "loc": [
+      97.5,
+      315.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.95,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Entry_East_Low",
+    "class": "StaticMeshActor",
+    "loc": [
+      180.0,
+      80.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      1.6,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_S_Kitchen_L",
+    "class": "StaticMeshActor",
+    "loc": [
+      255.5,
+      160.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.51,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_S_Kitchen_R",
+    "class": "StaticMeshActor",
+    "loc": [
+      512.0,
+      160.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.46,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_S_Kitchen_Top",
+    "class": "StaticMeshActor",
+    "loc": [
+      385.0,
+      160.0,
+      262.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.08,
+      0.18,
+      0.75
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_S_Bedroom_L",
+    "class": "StaticMeshActor",
+    "loc": [
+      675.5,
+      160.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.81,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_S_Bedroom_R",
+    "class": "StaticMeshActor",
+    "loc": [
+      964.5,
+      160.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.81,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_S_Bedroom_Top",
+    "class": "StaticMeshActor",
+    "loc": [
+      820.0,
+      160.0,
+      262.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.08,
+      0.18,
+      0.75
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_S_End",
+    "class": "StaticMeshActor",
+    "loc": [
+      1187.5,
+      160.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.65,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_N_Salon_L",
+    "class": "StaticMeshActor",
+    "loc": [
+      278.0,
+      315.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.96,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_N_Salon_R",
+    "class": "StaticMeshActor",
+    "loc": [
+      654.5,
+      315.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.41,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_N_Salon_Top",
+    "class": "StaticMeshActor",
+    "loc": [
+      430.0,
+      315.0,
+      262.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.08,
+      0.18,
+      0.75
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_N_Bathroom_L",
+    "class": "StaticMeshActor",
+    "loc": [
+      878.0,
+      315.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.06,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_N_Bathroom_R",
+    "class": "StaticMeshActor",
+    "loc": [
+      1092.0,
+      315.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.06,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_N_Bathroom_Top",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      315.0,
+      262.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.08,
+      0.18,
+      0.75
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_N_End",
+    "class": "StaticMeshActor",
+    "loc": [
+      1232.5,
+      315.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.75,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_EastEnd_S",
+    "class": "StaticMeshActor",
+    "loc": [
+      1320.0,
+      171.75,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      0.235,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_EastEnd_N",
+    "class": "StaticMeshActor",
+    "loc": [
+      1320.0,
+      303.25,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      0.235,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Corr_EastEnd_Top",
+    "class": "StaticMeshActor",
+    "loc": [
+      1320.0,
+      237.5,
+      262.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      1.08,
+      0.75
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_LoopEnd_Cover",
+    "class": "StaticMeshActor",
+    "loc": [
+      1320.0,
+      237.5,
+      115.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      1.19,
+      2.3
+    ],
+    "tags": [
+      "LoopWallCover"
+    ]
+  },
+  {
+    "label": "Wall_Kitchen_West",
+    "class": "StaticMeshActor",
+    "loc": [
+      -35.0,
+      -30.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      3.8,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Kitchen_South",
+    "class": "StaticMeshActor",
+    "loc": [
+      370.0,
+      -220.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.9,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Kitchen_East",
+    "class": "StaticMeshActor",
+    "loc": [
+      585.0,
+      -30.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      3.8,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Bedroom_South",
+    "class": "StaticMeshActor",
+    "loc": [
+      820.0,
+      -240.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.7,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Bedroom_East",
+    "class": "StaticMeshActor",
+    "loc": [
+      1055.0,
+      -40.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      4.0,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Salon_West",
+    "class": "StaticMeshActor",
+    "loc": [
+      195.0,
+      555.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      4.8,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Salon_North",
+    "class": "StaticMeshActor",
+    "loc": [
+      510.0,
+      795.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.3,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Salon_East",
+    "class": "StaticMeshActor",
+    "loc": [
+      825.0,
+      555.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      4.8,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Bath_North",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      635.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.2,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Wall_Bath_East",
+    "class": "StaticMeshActor",
+    "loc": [
+      1145.0,
+      475.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      3.2,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Frame_Door_Front",
+    "class": "StaticMeshActor",
+    "loc": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Door_Front",
+    "class": "StaticMeshActor",
+    "loc": [
+      38.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Door_Front"
+    ]
+  },
+  {
+    "label": "Frame_Door_Kitchen",
+    "class": "StaticMeshActor",
+    "loc": [
+      385.0,
+      160.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Door_Kitchen",
+    "class": "StaticMeshActor",
+    "loc": [
+      333.0,
+      160.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Door_Kitchen"
+    ]
+  },
+  {
+    "label": "Frame_Door_Salon",
+    "class": "StaticMeshActor",
+    "loc": [
+      430.0,
+      315.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Door_Salon",
+    "class": "StaticMeshActor",
+    "loc": [
+      378.0,
+      315.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Door_Salon"
+    ]
+  },
+  {
+    "label": "Frame_Door_Bedroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      820.0,
+      160.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Door_Bedroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      768.0,
+      160.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Door_Bedroom"
+    ]
+  },
+  {
+    "label": "Frame_Door_Bathroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      315.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Door_Bathroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      933.0,
+      315.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Door_Bathroom"
+    ]
+  },
+  {
+    "label": "Frame_Door_LoopEnd",
+    "class": "StaticMeshActor",
+    "loc": [
+      1320.0,
+      238.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Door_LoopEnd",
+    "class": "StaticMeshActor",
+    "loc": [
+      1320.0,
+      186.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Door_LoopEnd"
+    ]
+  },
+  {
+    "label": "Base_Entry_W",
+    "class": "StaticMeshActor",
+    "loc": [
+      10.0,
+      160.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      2.9,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Base_Corr_N1",
+    "class": "StaticMeshActor",
+    "loc": [
+      280.0,
+      305.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.8,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Base_Corr_N2",
+    "class": "StaticMeshActor",
+    "loc": [
+      680.0,
+      305.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      3.6,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Base_Corr_S1",
+    "class": "StaticMeshActor",
+    "loc": [
+      600.0,
+      170.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.8,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Base_Corr_S2",
+    "class": "StaticMeshActor",
+    "loc": [
+      1180.0,
+      170.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.4,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Switch_1",
+    "class": "StaticMeshActor",
+    "loc": [
+      171.0,
+      140.0,
+      122.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Switch_2",
+    "class": "StaticMeshActor",
+    "loc": [
+      315.0,
+      169.0,
+      122.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Switch_3",
+    "class": "StaticMeshActor",
+    "loc": [
+      495.0,
+      306.0,
+      122.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Switch_4",
+    "class": "StaticMeshActor",
+    "loc": [
+      750.0,
+      169.0,
+      122.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Switch_5",
+    "class": "StaticMeshActor",
+    "loc": [
+      915.0,
+      306.0,
+      122.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Decor_Painting1",
+    "class": "StaticMeshActor",
+    "loc": [
+      580.0,
+      304.0,
+      165.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "PaintingTilt"
+    ]
+  },
+  {
+    "label": "Decor_Painting2",
+    "class": "StaticMeshActor",
+    "loc": [
+      1140.0,
+      170.0,
+      165.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Window_Salon",
+    "class": "StaticMeshActor",
+    "loc": [
+      505.0,
+      785.0,
+      165.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Window_Bedroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      820.0,
+      -230.0,
+      165.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Interact_CoatRack",
+    "class": "StaticMeshActor",
+    "loc": [
+      10.0,
+      175.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "CoatRack"
+    ]
+  },
+  {
+    "label": "Prop_ShoeRack",
+    "class": "StaticMeshActor",
+    "loc": [
+      95.0,
+      290.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_Nazar",
+    "class": "StaticMeshActor",
+    "loc": [
+      95.0,
+      304.0,
+      175.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Interact_Intercom",
+    "class": "StaticMeshActor",
+    "loc": [
+      170.0,
+      90.0,
+      148.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Intercom"
+    ]
+  },
+  {
+    "label": "Prop_WallClock",
+    "class": "StaticMeshActor",
+    "loc": [
+      685.0,
+      304.0,
+      210.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "WallClock"
+    ]
+  },
+  {
+    "label": "Prop_Radiator",
+    "class": "StaticMeshActor",
+    "loc": [
+      630.0,
+      172.0,
+      12.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_KitchenCounter",
+    "class": "StaticMeshActor",
+    "loc": [
+      385.0,
+      -178.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "KitchenCounter"
+    ]
+  },
+  {
+    "label": "Prop_UpperCabinet",
+    "class": "StaticMeshActor",
+    "loc": [
+      385.0,
+      -206.0,
+      152.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_Fridge",
+    "class": "StaticMeshActor",
+    "loc": [
+      535.0,
+      -172.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_KitchenTable",
+    "class": "StaticMeshActor",
+    "loc": [
+      360.0,
+      -10.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "KitchenTable"
+    ]
+  },
+  {
+    "label": "Prop_Kombi",
+    "class": "StaticMeshActor",
+    "loc": [
+      235.0,
+      -160.0,
+      178.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "KitchenItem_Pan",
+    "class": "StaticMeshActor",
+    "loc": [
+      415.0,
+      -65.0,
+      93.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      20.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "KitchenItem"
+    ]
+  },
+  {
+    "label": "KitchenItem_Pot",
+    "class": "StaticMeshActor",
+    "loc": [
+      460.0,
+      -65.0,
+      93.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "KitchenItem"
+    ]
+  },
+  {
+    "label": "KitchenItem_Cup",
+    "class": "StaticMeshActor",
+    "loc": [
+      380.0,
+      -95.0,
+      93.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "KitchenItem"
+    ]
+  },
+  {
+    "label": "Prop_Sofa",
+    "class": "StaticMeshActor",
+    "loc": [
+      460.0,
+      720.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_CoffeeTable",
+    "class": "StaticMeshActor",
+    "loc": [
+      460.0,
+      560.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_KilimRug",
+    "class": "StaticMeshActor",
+    "loc": [
+      460.0,
+      560.0,
+      1.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_TVUnit",
+    "class": "StaticMeshActor",
+    "loc": [
+      795.0,
+      560.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_Bookshelf",
+    "class": "StaticMeshActor",
+    "loc": [
+      222.0,
+      560.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_Newspaper",
+    "class": "StaticMeshActor",
+    "loc": [
+      445.0,
+      555.0,
+      45.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      14.000000000000004
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Newspaper"
+    ]
+  },
+  {
+    "label": "Fixture_Salon",
+    "class": "StaticMeshActor",
+    "loc": [
+      505.0,
+      555.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Interact_Bed",
+    "class": "StaticMeshActor",
+    "loc": [
+      860.0,
+      -125.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Bed"
+    ]
+  },
+  {
+    "label": "Prop_Nightstand",
+    "class": "StaticMeshActor",
+    "loc": [
+      970.0,
+      -205.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_Wardrobe",
+    "class": "StaticMeshActor",
+    "loc": [
+      670.0,
+      -205.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_BathSink",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      598.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_Toilet",
+    "class": "StaticMeshActor",
+    "loc": [
+      1095.0,
+      540.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Interact_Mirror",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      623.0,
+      152.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Mirror"
+    ]
+  },
+  {
+    "label": "Scare_SeveredHead",
+    "class": "StaticMeshActor",
+    "loc": [
+      958.0,
+      327.0,
+      165.0
+    ],
+    "rot": [
+      15.016751406224623,
+      -13.352833523410364,
+      -92.33195703200899
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "SeveredHead"
+    ]
+  },
+  {
+    "label": "Light_ScareRim",
+    "class": "PointLight",
+    "loc": [
+      955.0,
+      290.0,
+      175.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ScareRimLight"
+    ]
+  },
+  {
+    "label": "Scatter_Cup1",
+    "class": "StaticMeshActor",
+    "loc": [
+      415.0,
+      550.0,
+      44.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ScatterProp"
+    ]
+  },
+  {
+    "label": "Scatter_Book1",
+    "class": "StaticMeshActor",
+    "loc": [
+      485.0,
+      565.0,
+      44.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ScatterProp"
+    ]
+  },
+  {
+    "label": "Loop_Book1",
+    "class": "StaticMeshActor",
+    "loc": [
+      222.0,
+      550.0,
+      110.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "LoopScatter"
+    ]
+  },
+  {
+    "label": "Loop_Cup1",
+    "class": "StaticMeshActor",
+    "loc": [
+      360.0,
+      -10.0,
+      77.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "LoopScatter"
+    ]
+  },
+  {
+    "label": "Loop_Book2",
+    "class": "StaticMeshActor",
+    "loc": [
+      970.0,
+      -205.0,
+      54.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "LoopScatter"
+    ]
+  },
+  {
+    "label": "Loop_Plate1",
+    "class": "StaticMeshActor",
+    "loc": [
+      395.0,
+      -5.0,
+      77.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "LoopScatter"
+    ]
+  },
+  {
+    "label": "Stair_Landing_Floor",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1940.0,
+      -2140.0,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.6,
+      2.8,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Ceiling",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1940.0,
+      -2140.0,
+      386.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.6,
+      2.8,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Wall_W",
+    "class": "StaticMeshActor",
+    "loc": [
+      -2121.0,
+      -2140.0,
+      190.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      2.8,
+      3.8
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Wall_E",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1769.0,
+      -2140.0,
+      190.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      2.8,
+      3.8
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Wall_S",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1940.0,
+      -2286.0,
+      190.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.6,
+      0.18,
+      3.8
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Flight",
+    "class": "StaticMeshActor",
+    "loc": [
+      -2020.0,
+      -2210.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_UpperLanding",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1745.0,
+      -2200.0,
+      138.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.7,
+      1.6,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Door8Frame",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1778.0,
+      -2200.0,
+      144.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Door8",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1778.0,
+      -2252.0,
+      144.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Plate8",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1782.0,
+      -2200.0,
+      315.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Tape1",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1785.0,
+      -2200.0,
+      245.0
+    ],
+    "rot": [
+      16.000000000000018,
+      0.0,
+      -89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Tape2",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1785.0,
+      -2200.0,
+      245.0
+    ],
+    "rot": [
+      -14.000000000000002,
+      0.0,
+      -90.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Stairwell",
+    "class": "PointLight",
+    "loc": [
+      -1910.0,
+      -2160.0,
+      355.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ExteriorLight"
+    ]
+  },
+  {
+    "label": "Ext_Road",
+    "class": "StaticMeshActor",
+    "loc": [
+      2500.0,
+      0.0,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      36.0,
+      24.0,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ext_Apartment",
+    "class": "StaticMeshActor",
+    "loc": [
+      2500.0,
+      500.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ext_PoliceCar",
+    "class": "StaticMeshActor",
+    "loc": [
+      2780.0,
+      -180.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      155.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ext_FarBuilding1",
+    "class": "StaticMeshActor",
+    "loc": [
+      700.0,
+      2200.0,
+      700.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      12.0,
+      8.0,
+      14.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ext_FarBuilding2",
+    "class": "StaticMeshActor",
+    "loc": [
+      4250.0,
+      490.0,
+      800.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      14.0,
+      8.0,
+      16.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Ext_PoliceRed",
+    "class": "PointLight",
+    "loc": [
+      2750.0,
+      -210.0,
+      165.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ExteriorLight"
+    ]
+  },
+  {
+    "label": "Ext_PoliceBlue",
+    "class": "PointLight",
+    "loc": [
+      2810.0,
+      -150.0,
+      165.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ExteriorLight"
+    ]
+  },
+  {
+    "label": "Ext_LobbyGlow",
+    "class": "PointLight",
+    "loc": [
+      2500.0,
+      360.0,
+      220.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ExteriorLight"
+    ]
+  },
+  {
+    "label": "Atm_Moonlight",
+    "class": "DirectionalLight",
+    "loc": [
+      2500.0,
+      0.0,
+      1000.0
+    ],
+    "rot": [
+      -0.0,
+      -34.999999999999986,
+      119.99999999999997
+    ],
+    "scale": [
+      2.5,
+      2.5,
+      2.5
+    ],
+    "tags": []
+  },
+  {
+    "label": "Atm_SkyAtmosphere",
+    "class": "SkyAtmosphere",
+    "loc": [
+      2500.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Atm_HeightFog",
+    "class": "ExponentialHeightFog",
+    "loc": [
+      2500.0,
+      0.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Capture_ExteriorIntercom",
+    "class": "SceneCapture2D",
+    "loc": [
+      2320.0,
+      -480.0,
+      180.0
+    ],
+    "rot": [
+      -0.0,
+      4.0,
+      72.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Cam_Peephole",
+    "class": "CameraActor",
+    "loc": [
+      -1910.0,
+      -2018.0,
+      156.0
+    ],
+    "rot": [
+      -0.0,
+      -8.000000000000004,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Cam_Peephole"
+    ]
+  },
+  {
+    "label": "Cam_Intercom",
+    "class": "CameraActor",
+    "loc": [
+      2320.0,
+      -480.0,
+      180.0
+    ],
+    "rot": [
+      -0.0,
+      4.0,
+      72.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Cam_Intercom"
+    ]
+  },
+  {
+    "label": "Cam_CinExt",
+    "class": "CameraActor",
+    "loc": [
+      2080.0,
+      -680.0,
+      210.0
+    ],
+    "rot": [
+      3.997592582270086e-16,
+      6.000000000000001,
+      62.000000000000014
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Cam_CinExt"
+    ]
+  },
+  {
+    "label": "Cam_CinStair",
+    "class": "CameraActor",
+    "loc": [
+      -1970.0,
+      -2200.0,
+      215.0
+    ],
+    "rot": [
+      2.0073823832781437e-16,
+      8.000000000000002,
+      -4.999999999999998
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "Cam_CinStair"
+    ]
+  },
+  {
+    "label": "Fixture_Light_Corridor_L1",
+    "class": "StaticMeshActor",
+    "loc": [
+      380.0,
+      237.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Corridor_L1",
+    "class": "PointLight",
+    "loc": [
+      380.0,
+      237.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Fixture_Light_Corridor_L2",
+    "class": "StaticMeshActor",
+    "loc": [
+      740.0,
+      237.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Corridor_L2",
+    "class": "PointLight",
+    "loc": [
+      740.0,
+      237.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Fixture_Light_Corridor_L3",
+    "class": "StaticMeshActor",
+    "loc": [
+      1120.0,
+      237.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Corridor_L3",
+    "class": "PointLight",
+    "loc": [
+      1120.0,
+      237.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Fixture_Light_Entry",
+    "class": "StaticMeshActor",
+    "loc": [
+      90.0,
+      160.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Entry",
+    "class": "PointLight",
+    "loc": [
+      90.0,
+      160.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Fixture_Light_Kitchen",
+    "class": "StaticMeshActor",
+    "loc": [
+      385.0,
+      -40.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Kitchen",
+    "class": "PointLight",
+    "loc": [
+      385.0,
+      -40.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Fixture_Light_Bedroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      830.0,
+      -60.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Bedroom",
+    "class": "PointLight",
+    "loc": [
+      835.4617828838271,
+      -45.33891604802315,
+      267.00239204450276
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Fixture_Light_Bathroom",
+    "class": "StaticMeshActor",
+    "loc": [
+      985.0,
+      475.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Bathroom",
+    "class": "PointLight",
+    "loc": [
+      985.0,
+      475.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Light_Salon_Avize",
+    "class": "PointLight",
+    "loc": [
+      505.0,
+      555.0,
+      255.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FX_DustMotes_1",
+    "class": "NiagaraActor",
+    "loc": [
+      450.0,
+      237.0,
+      160.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FX_DustMotes_2",
+    "class": "NiagaraActor",
+    "loc": [
+      505.0,
+      555.0,
+      160.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FX_DustMotes_3",
+    "class": "NiagaraActor",
+    "loc": [
+      90.0,
+      -140.0,
+      180.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "PPV_Apartment_Exposure",
+    "class": "PostProcessVolume",
+    "loc": [
+      600.0,
+      237.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "PlayerStart_Entry",
+    "class": "PlayerStart",
+    "loc": [
+      90.0,
+      95.0,
+      102.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Prop_HangingCoat",
+    "class": "StaticMeshActor",
+    "loc": [
+      10.0,
+      175.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "HangingCoat"
+    ]
+  },
+  {
+    "label": "PlaceSlot_1",
+    "class": "StaticMeshActor",
+    "loc": [
+      324.0,
+      -10.0,
+      78.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.24,
+      0.24,
+      0.03
+    ],
+    "tags": [
+      "PlaceSlot"
+    ]
+  },
+  {
+    "label": "PlaceSlot_2",
+    "class": "StaticMeshActor",
+    "loc": [
+      360.0,
+      -10.0,
+      78.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.24,
+      0.24,
+      0.03
+    ],
+    "tags": [
+      "PlaceSlot"
+    ]
+  },
+  {
+    "label": "PlaceSlot_3",
+    "class": "StaticMeshActor",
+    "loc": [
+      396.0,
+      -10.0,
+      78.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.24,
+      0.24,
+      0.03
+    ],
+    "tags": [
+      "PlaceSlot"
+    ]
+  },
+  {
+    "label": "Wall_Entry_South_R2",
+    "class": "StaticMeshActor",
+    "loc": [
+      192.0,
+      0.0,
+      490.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.36,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Stair_Wall_N_Back",
+    "class": "StaticMeshActor",
+    "loc": [
+      -1940.0,
+      -1991.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.6,
+      0.18,
+      3.8
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Floor",
+    "class": "StaticMeshActor",
+    "loc": [
+      210.0,
+      -166.5,
+      -6.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.56,
+      3.33,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Ceil",
+    "class": "StaticMeshActor",
+    "loc": [
+      210.0,
+      -166.5,
+      306.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.56,
+      3.33,
+      0.12
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Wall_W",
+    "class": "StaticMeshActor",
+    "loc": [
+      0.0,
+      -157.5,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      3.15,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Wall_S",
+    "class": "StaticMeshActor",
+    "loc": [
+      210.0,
+      -315.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.56,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Wall_E_Stub",
+    "class": "StaticMeshActor",
+    "loc": [
+      180.0,
+      -80.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      1.6,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Corr_N",
+    "class": "StaticMeshActor",
+    "loc": [
+      304.5,
+      -160.0,
+      480.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.67,
+      0.18,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Corr_End",
+    "class": "StaticMeshActor",
+    "loc": [
+      420.0,
+      -233.0,
+      540.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      1.64,
+      3.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_ShoeRack",
+    "class": "StaticMeshActor",
+    "loc": [
+      95.0,
+      -290.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Nazar",
+    "class": "StaticMeshActor",
+    "loc": [
+      95.0,
+      -304.0,
+      175.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Fixture_FakeEntry_Light1",
+    "class": "StaticMeshActor",
+    "loc": [
+      90.0,
+      -160.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Light1",
+    "class": "PointLight",
+    "loc": [
+      90.0,
+      -160.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ExteriorLight"
+    ]
+  },
+  {
+    "label": "Fixture_FakeEntry_Light2",
+    "class": "StaticMeshActor",
+    "loc": [
+      320.0,
+      -237.0,
+      298.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "FakeEntry_Light2",
+    "class": "PointLight",
+    "loc": [
+      320.0,
+      -237.0,
+      274.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ExteriorLight"
+    ]
+  },
+  {
+    "label": "BedroomDrawerUnit",
+    "class": "StaticMeshActor",
+    "loc": [
+      638.0,
+      -105.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "BedroomDrawerTop",
+    "class": "StaticMeshActor",
+    "loc": [
+      638.0,
+      -105.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "BedroomDrawer"
+    ]
+  },
+  {
+    "label": "Prop_LoopKey",
+    "class": "StaticMeshActor",
+    "loc": [
+      638.0,
+      -105.0,
+      56.5
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "LoopKey"
+    ]
+  },
+  {
+    "label": "Decor_Doormat",
+    "class": "StaticMeshActor",
+    "loc": [
+      90.0,
+      42.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Decor_Slippers",
+    "class": "StaticMeshActor",
+    "loc": [
+      75.0,
+      255.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      165.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Decor_Teacup",
+    "class": "StaticMeshActor",
+    "loc": [
+      472.0,
+      545.0,
+      44.5
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      25.000000000000014
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Decor_Remote",
+    "class": "StaticMeshActor",
+    "loc": [
+      425.0,
+      575.0,
+      44.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -35.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Decor_WaterBottle",
+    "class": "StaticMeshActor",
+    "loc": [
+      305.0,
+      -165.0,
+      92.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "Decor_Towel",
+    "class": "StaticMeshActor",
+    "loc": [
+      842.0,
+      505.0,
+      145.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": []
+  },
+  {
+    "label": "TVStaticScreen",
+    "class": "StaticMeshActor",
+    "loc": [
+      786.0,
+      560.0,
+      102.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.16,
+      0.01,
+      0.64
+    ],
+    "tags": [
+      "TVStatic"
+    ]
+  },
+  {
+    "label": "Shadow_Peripheral",
+    "class": "StaticMeshActor",
+    "loc": [
+      1250.0,
+      237.0,
+      0.0
+    ],
+    "rot": [
+      -0.0,
+      0.0,
+      180.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ShadowPeripheral"
+    ]
+  },
+  {
+    "label": "Shadow_Exterior",
+    "class": "StaticMeshActor",
+    "loc": [
+      2500.0,
+      140.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ShadowExterior"
+    ]
+  },
+  {
+    "label": "Shadow_Kitchen",
+    "class": "StaticMeshActor",
+    "loc": [
+      520.0,
+      237.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      -90.00000000000001
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tags": [
+      "ShadowKitchen"
+    ]
+  },
+  {
+    "label": "FakeEntry_Wall_E_Stub2",
+    "class": "StaticMeshActor",
+    "loc": [
+      180.0,
+      -150.0,
+      150.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.18,
+      1.6,
+      3.0
+    ],
+    "tags": []
+  }
+]
