@@ -2,6 +2,7 @@
 
 #include "AudioDevice.h"
 #include "Engine/Engine.h"
+#include "Engine/Texture2D.h"
 #include "GameFramework/GameUserSettings.h"
 #include "GameFramework/PlayerController.h"
 #include "GenericPlatform/GenericPlatformMisc.h"
@@ -9,24 +10,27 @@
 #include "Kismet/KismetSystemLibrary.h"
 #include "Misc/ConfigCacheIni.h"
 #include "Styling/CoreStyle.h"
+#include "Widgets/Images/SImage.h"
 #include "Widgets/Input/SButton.h"
 #include "Widgets/Input/SSlider.h"
 #include "Widgets/Layout/SBorder.h"
 #include "Widgets/Layout/SBox.h"
+#include "Widgets/Layout/SScaleBox.h"
 #include "Widgets/Layout/SSpacer.h"
 #include "Widgets/Layout/SWidgetSwitcher.h"
 #include "Widgets/SBoxPanel.h"
+#include "Widgets/SOverlay.h"
 #include "Widgets/Text/STextBlock.h"
 
 namespace PresenceMenuColors
 {
-	static const FLinearColor Background(0.0f, 0.0f, 0.0f, 1.0f);            // Pitch black (#000000)
-	static const FLinearColor Panel(0.05f, 0.05f, 0.05f, 0.96f);             // #0D0D0D
-	static const FLinearColor ButtonNormal(0.09f, 0.09f, 0.09f, 1.0f);       // #171717
-	static const FLinearColor ButtonActive(0.43f, 0.11f, 0.11f, 1.0f);       // #6E1D1D
-	static const FLinearColor TextPrimary(0.92f, 0.89f, 0.83f, 1.0f);        // #EAE2D3
-	static const FLinearColor TextMuted(0.55f, 0.53f, 0.49f, 1.0f);          // #8C877D
-	static const FLinearColor AccentCrimson(0.68f, 0.20f, 0.20f, 1.0f);      // #AE3333
+	static const FLinearColor Background(0.0f, 0.0f, 0.0f, 1.0f);
+	static const FLinearColor Panel(0.05f, 0.05f, 0.05f, 0.92f);
+	static const FLinearColor ButtonNormal(0.06f, 0.06f, 0.06f, 0.84f);
+	static const FLinearColor ButtonActive(0.43f, 0.11f, 0.11f, 0.92f);
+	static const FLinearColor TextPrimary(0.94f, 0.91f, 0.85f, 1.0f);
+	static const FLinearColor TextMuted(0.60f, 0.58f, 0.54f, 1.0f);
+	static const FLinearColor AccentCrimson(0.75f, 0.22f, 0.22f, 1.0f);
 }
 
 void SPresenceMainMenu::Construct(const FArguments& InArgs)
@@ -50,22 +54,52 @@ void SPresenceMainMenu::Construct(const FArguments& InArgs)
 	}
 	ApplyMasterVolume(MasterVolume, false);
 
+	// Load the uploaded poster texture
+	LoadedPosterTexture = LoadObject<UTexture2D>(nullptr, TEXT("/Game/Presence/Textures/T_MainMenuPoster.T_MainMenuPoster"));
+	if (LoadedPosterTexture.IsValid())
+	{
+		PosterBrush = MakeShareable(new FSlateBrush());
+		PosterBrush->SetResourceObject(LoadedPosterTexture.Get());
+		PosterBrush->ImageSize = FVector2D(LoadedPosterTexture->GetSizeX(), LoadedPosterTexture->GetSizeY());
+		PosterBrush->DrawAs = ESlateBrushDrawType::Image;
+	}
+
 	ChildSlot
 	[
 		SNew(SBorder)
 		.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
 		.BorderBackgroundColor(PresenceMenuColors::Background)
-		.Padding(64.0f)
+		.Padding(0.0f)
 		[
-			SAssignNew(RootSwitcher, SWidgetSwitcher)
-			.WidgetIndex(0)
-			+ SWidgetSwitcher::Slot()
+			SNew(SOverlay)
+			// Full-screen poster backdrop
+			+ SOverlay::Slot()
+			.HAlign(HAlign_Fill)
+			.VAlign(VAlign_Fill)
 			[
-				BuildMainMenuView()
+				SNew(SScaleBox)
+				.Stretch(EStretch::ScaleToFit)
+				[
+					PosterBrush.IsValid()
+					? StaticCastSharedRef<SWidget>(SNew(SImage).Image(PosterBrush.Get()))
+					: StaticCastSharedRef<SWidget>(SNew(SSpacer))
+				]
 			]
-			+ SWidgetSwitcher::Slot()
+			// Interactive Menu / Settings Switcher
+			+ SOverlay::Slot()
+			.HAlign(HAlign_Fill)
+			.VAlign(VAlign_Fill)
 			[
-				BuildSettingsView()
+				SAssignNew(RootSwitcher, SWidgetSwitcher)
+				.WidgetIndex(0)
+				+ SWidgetSwitcher::Slot()
+				[
+					BuildMainMenuView()
+				]
+				+ SWidgetSwitcher::Slot()
+				[
+					BuildSettingsView()
+				]
 			]
 		]
 	];
@@ -74,50 +108,31 @@ void SPresenceMainMenu::Construct(const FArguments& InArgs)
 TSharedRef<SWidget> SPresenceMainMenu::BuildMainMenuView()
 {
 	return SNew(SBox)
-		.HAlign(HAlign_Center)
+		.HAlign(HAlign_Right)
 		.VAlign(VAlign_Center)
+		.Padding(FMargin(0.0f, 0.0f, 110.0f, 0.0f))
 		[
 			SNew(SVerticalBox)
 			+ SVerticalBox::Slot()
 			.AutoHeight()
 			.HAlign(HAlign_Center)
-			.Padding(0.0f, 0.0f, 0.0f, 6.0f)
+			.Padding(0.0f, 7.0f)
 			[
-				SNew(STextBlock)
-				.Text(FText::FromString(TEXT("PRESENCE")))
-				.Font(FCoreStyle::GetDefaultFontStyle("Bold", 62))
-				.ColorAndOpacity(PresenceMenuColors::TextPrimary)
-			]
-			+ SVerticalBox::Slot()
-			.AutoHeight()
-			.HAlign(HAlign_Center)
-			.Padding(0.0f, 0.0f, 0.0f, 54.0f)
-			[
-				SNew(STextBlock)
-				.Text(FText::FromString(TEXT("V  A  R  L  I  K")))
-				.Font(FCoreStyle::GetDefaultFontStyle("Regular", 15))
-				.ColorAndOpacity(PresenceMenuColors::AccentCrimson)
+				MakeMenuButton(TEXT("START"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnPlayClicked))
 			]
 			+ SVerticalBox::Slot()
 			.AutoHeight()
 			.HAlign(HAlign_Center)
 			.Padding(0.0f, 7.0f)
 			[
-				MakeMenuButton(TEXT("BAŞLAT"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnPlayClicked))
+				MakeMenuButton(TEXT("SETTINGS"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnSettingsClicked))
 			]
 			+ SVerticalBox::Slot()
 			.AutoHeight()
 			.HAlign(HAlign_Center)
 			.Padding(0.0f, 7.0f)
 			[
-				MakeMenuButton(TEXT("AYARLAR"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnSettingsClicked))
-			]
-			+ SVerticalBox::Slot()
-			.AutoHeight()
-			.HAlign(HAlign_Center)
-			.Padding(0.0f, 7.0f)
-			[
-				MakeMenuButton(TEXT("ÇIKIŞ"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnQuitClicked))
+				MakeMenuButton(TEXT("EXIT"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnQuitClicked))
 			]
 		];
 }
@@ -127,8 +142,8 @@ TSharedRef<SWidget> SPresenceMainMenu::BuildSettingsView()
 	auto MakeTabButton = [this](const FString& Label, int32 TabIndex) -> TSharedRef<SWidget>
 	{
 		return SNew(SBox)
-			.WidthOverride(240.0f)
-			.HeightOverride(50.0f)
+			.WidthOverride(220.0f)
+			.HeightOverride(48.0f)
 			[
 				SNew(SButton)
 				.ButtonColorAndOpacity(this, &SPresenceMainMenu::GetTabButtonColor, TabIndex)
@@ -145,67 +160,57 @@ TSharedRef<SWidget> SPresenceMainMenu::BuildSettingsView()
 			];
 	};
 
-	return SNew(SBox)
-		.HAlign(HAlign_Center)
-		.VAlign(VAlign_Center)
+	return SNew(SBorder)
+		.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
+		.BorderBackgroundColor(FLinearColor(0.0f, 0.0f, 0.0f, 0.78f))
 		[
 			SNew(SBox)
-			.WidthOverride(860.0f)
-			.HeightOverride(440.0f)
+			.HAlign(HAlign_Center)
+			.VAlign(VAlign_Center)
 			[
-				SNew(SVerticalBox)
-				+ SVerticalBox::Slot()
-				.AutoHeight()
-				.Padding(0.0f, 0.0f, 0.0f, 24.0f)
+				SNew(SBox)
+				.WidthOverride(840.0f)
+				.HeightOverride(420.0f)
 				[
-					SNew(STextBlock)
-					.Text(FText::FromString(TEXT("AYARLAR")))
-					.Font(FCoreStyle::GetDefaultFontStyle("Bold", 34))
-					.ColorAndOpacity(PresenceMenuColors::TextPrimary)
-				]
-				+ SVerticalBox::Slot()
-				.FillHeight(1.0f)
-				[
-					SNew(SHorizontalBox)
-					+ SHorizontalBox::Slot()
-					.AutoWidth()
-					.Padding(0.0f, 0.0f, 28.0f, 0.0f)
+					SNew(SVerticalBox)
+					+ SVerticalBox::Slot()
+					.AutoHeight()
+					.Padding(0.0f, 0.0f, 0.0f, 22.0f)
 					[
-						SNew(SVerticalBox)
-						+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 4.0f)
-						[
-							MakeTabButton(TEXT("SES AYARI"), 0)
-						]
-						+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 4.0f)
-						[
-							MakeTabButton(TEXT("GRAFİK AYARI"), 1)
-						]
-						+ SVerticalBox::Slot().FillHeight(1.0f)
-						[
-							SNew(SSpacer)
-						]
-						+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 12.0f, 0.0f, 0.0f)
-						[
-							MakeMenuButton(TEXT("GERİ"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnBackClicked), 240.0f)
-						]
+						SNew(STextBlock)
+						.Text(FText::FromString(TEXT("SETTINGS")))
+						.Font(FCoreStyle::GetDefaultFontStyle("Bold", 32))
+						.ColorAndOpacity(PresenceMenuColors::TextPrimary)
 					]
-					+ SHorizontalBox::Slot()
-					.FillWidth(1.0f)
+					+ SVerticalBox::Slot()
+					.FillHeight(1.0f)
 					[
-						SNew(SBorder)
-						.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
-						.BorderBackgroundColor(PresenceMenuColors::Panel)
-						.Padding(36.0f)
+						SNew(SHorizontalBox)
+						+ SHorizontalBox::Slot()
+						.AutoWidth()
+						.Padding(0.0f, 0.0f, 24.0f, 0.0f)
 						[
-							SAssignNew(SettingsSwitcher, SWidgetSwitcher)
-							.WidgetIndex(ActiveTabIndex)
-							+ SWidgetSwitcher::Slot()
+							SNew(SVerticalBox)
+							+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 4.0f) [ MakeTabButton(TEXT("AUDIO"), 0) ]
+							+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 4.0f) [ MakeTabButton(TEXT("GRAPHICS"), 1) ]
+							+ SVerticalBox::Slot().FillHeight(1.0f) [ SNew(SSpacer) ]
+							+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 12.0f, 0.0f, 0.0f)
 							[
-								BuildAudioPanel()
+								MakeMenuButton(TEXT("BACK"), FOnClicked::CreateSP(this, &SPresenceMainMenu::OnBackClicked), 220.0f)
 							]
-							+ SWidgetSwitcher::Slot()
+						]
+						+ SHorizontalBox::Slot()
+						.FillWidth(1.0f)
+						[
+							SNew(SBorder)
+							.BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
+							.BorderBackgroundColor(PresenceMenuColors::Panel)
+							.Padding(34.0f)
 							[
-								BuildGraphicsPanel()
+								SAssignNew(SettingsSwitcher, SWidgetSwitcher)
+								.WidgetIndex(ActiveTabIndex)
+								+ SWidgetSwitcher::Slot() [ BuildAudioPanel() ]
+								+ SWidgetSwitcher::Slot() [ BuildGraphicsPanel() ]
 							]
 						]
 					]
@@ -237,30 +242,23 @@ TSharedRef<SWidget> SPresenceMainMenu::BuildAudioPanel()
 	};
 
 	return SNew(SVerticalBox)
-		+ SVerticalBox::Slot()
-		.AutoHeight()
-		.Padding(0.0f, 0.0f, 0.0f, 10.0f)
+		+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 0.0f, 0.0f, 10.0f)
 		[
 			SNew(STextBlock)
-			.Text(FText::FromString(TEXT("SES AYARI")))
+			.Text(FText::FromString(TEXT("AUDIO")))
 			.Font(FCoreStyle::GetDefaultFontStyle("Bold", 22))
 			.ColorAndOpacity(PresenceMenuColors::TextPrimary)
 		]
-		+ SVerticalBox::Slot()
-		.AutoHeight()
-		.Padding(0.0f, 0.0f, 0.0f, 24.0f)
+		+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 0.0f, 0.0f, 22.0f)
 		[
 			SNew(STextBlock)
-			.Text(FText::FromString(TEXT("Genel oyun ses seviyesini ayarlayın.")))
+			.Text(FText::FromString(TEXT("Adjust master game volume.")))
 			.Font(FCoreStyle::GetDefaultFontStyle("Regular", 13))
 			.ColorAndOpacity(PresenceMenuColors::TextMuted)
 		]
-		+ SVerticalBox::Slot()
-		.AutoHeight()
-		.Padding(0.0f, 0.0f, 0.0f, 18.0f)
+		+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 0.0f, 0.0f, 18.0f)
 		[
-			SNew(SBox)
-			.WidthOverride(420.0f)
+			SNew(SBox).WidthOverride(420.0f)
 			[
 				SNew(SSlider)
 				.MinValue(0.0f)
@@ -269,19 +267,16 @@ TSharedRef<SWidget> SPresenceMainMenu::BuildAudioPanel()
 				.OnValueChanged(this, &SPresenceMainMenu::OnMasterVolumeChanged)
 			]
 		]
-		+ SVerticalBox::Slot()
-		.AutoHeight()
-		.Padding(0.0f, 0.0f, 0.0f, 20.0f)
+		+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 0.0f, 0.0f, 20.0f)
 		[
 			SNew(SHorizontalBox)
-			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("%0"),   0.0f) ]
-			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("%25"),  0.25f) ]
-			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("%50"),  0.50f) ]
-			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("%75"),  0.75f) ]
-			+ SHorizontalBox::Slot().AutoWidth()                                 [ MakeVolBtn(TEXT("%100"), 1.0f) ]
+			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("0%"),   0.0f) ]
+			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("25%"),  0.25f) ]
+			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("50%"),  0.50f) ]
+			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 8.0f, 0.0f) [ MakeVolBtn(TEXT("75%"),  0.75f) ]
+			+ SHorizontalBox::Slot().AutoWidth()                                 [ MakeVolBtn(TEXT("100%"), 1.0f) ]
 		]
-		+ SVerticalBox::Slot()
-		.AutoHeight()
+		+ SVerticalBox::Slot().AutoHeight()
 		[
 			SNew(STextBlock)
 			.Text(this, &SPresenceMainMenu::GetVolumeStatusText)
@@ -295,7 +290,7 @@ TSharedRef<SWidget> SPresenceMainMenu::BuildGraphicsPanel()
 	auto MakeQualityButton = [this](const FString& Label, int32 QualityLevel) -> TSharedRef<SWidget>
 	{
 		return SNew(SBox)
-			.WidthOverride(125.0f)
+			.WidthOverride(122.0f)
 			.HeightOverride(48.0f)
 			[
 				SNew(SButton)
@@ -313,48 +308,29 @@ TSharedRef<SWidget> SPresenceMainMenu::BuildGraphicsPanel()
 	};
 
 	return SNew(SVerticalBox)
-		+ SVerticalBox::Slot()
-		.AutoHeight()
-		.Padding(0.0f, 0.0f, 0.0f, 10.0f)
+		+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 0.0f, 0.0f, 10.0f)
 		[
 			SNew(STextBlock)
-			.Text(FText::FromString(TEXT("GRAFİK AYARI")))
+			.Text(FText::FromString(TEXT("GRAPHICS")))
 			.Font(FCoreStyle::GetDefaultFontStyle("Bold", 22))
 			.ColorAndOpacity(PresenceMenuColors::TextPrimary)
 		]
-		+ SVerticalBox::Slot()
-		.AutoHeight()
-		.Padding(0.0f, 0.0f, 0.0f, 28.0f)
+		+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 0.0f, 0.0f, 26.0f)
 		[
 			SNew(STextBlock)
-			.Text(FText::FromString(TEXT("Grafik kalite seviyesini seçin.")))
+			.Text(FText::FromString(TEXT("Select graphics quality preset.")))
 			.Font(FCoreStyle::GetDefaultFontStyle("Regular", 13))
 			.ColorAndOpacity(PresenceMenuColors::TextMuted)
 		]
-		+ SVerticalBox::Slot()
-		.AutoHeight()
-		.Padding(0.0f, 0.0f, 0.0f, 24.0f)
+		+ SVerticalBox::Slot().AutoHeight().Padding(0.0f, 0.0f, 0.0f, 24.0f)
 		[
 			SNew(SHorizontalBox)
-			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 10.0f, 0.0f)
-			[
-				MakeQualityButton(TEXT("LOW"), 0)
-			]
-			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 10.0f, 0.0f)
-			[
-				MakeQualityButton(TEXT("MEDIUM"), 1)
-			]
-			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 10.0f, 0.0f)
-			[
-				MakeQualityButton(TEXT("HIGH"), 2)
-			]
-			+ SHorizontalBox::Slot().AutoWidth()
-			[
-				MakeQualityButton(TEXT("VERY HIGH"), 3)
-			]
+			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 10.0f, 0.0f) [ MakeQualityButton(TEXT("LOW"), 0) ]
+			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 10.0f, 0.0f) [ MakeQualityButton(TEXT("MEDIUM"), 1) ]
+			+ SHorizontalBox::Slot().AutoWidth().Padding(0.0f, 0.0f, 10.0f, 0.0f) [ MakeQualityButton(TEXT("HIGH"), 2) ]
+			+ SHorizontalBox::Slot().AutoWidth()                                  [ MakeQualityButton(TEXT("VERY HIGH"), 3) ]
 		]
-		+ SVerticalBox::Slot()
-		.AutoHeight()
+		+ SVerticalBox::Slot().AutoHeight()
 		[
 			SNew(STextBlock)
 			.Text(this, &SPresenceMainMenu::GetActiveQualityStatusText)
@@ -367,7 +343,7 @@ TSharedRef<SWidget> SPresenceMainMenu::MakeMenuButton(const FString& Label, FOnC
 {
 	return SNew(SBox)
 		.WidthOverride(Width)
-		.HeightOverride(52.0f)
+		.HeightOverride(48.0f)
 		[
 			SNew(SButton)
 			.ButtonColorAndOpacity(PresenceMenuColors::ButtonNormal)
@@ -390,7 +366,6 @@ FReply SPresenceMainMenu::OnPlayClicked()
 		FInputModeGameOnly GameMode;
 		PC->SetInputMode(GameMode);
 		PC->bShowMouseCursor = false;
-
 		UGameplayStatics::OpenLevel(PC, ApartmentLevelName);
 	}
 	return FReply::Handled();
@@ -398,10 +373,7 @@ FReply SPresenceMainMenu::OnPlayClicked()
 
 FReply SPresenceMainMenu::OnSettingsClicked()
 {
-	if (RootSwitcher.IsValid())
-	{
-		RootSwitcher->SetActiveWidgetIndex(1);
-	}
+	if (RootSwitcher.IsValid()) RootSwitcher->SetActiveWidgetIndex(1);
 	return FReply::Handled();
 }
 
@@ -420,20 +392,14 @@ FReply SPresenceMainMenu::OnQuitClicked()
 
 FReply SPresenceMainMenu::OnBackClicked()
 {
-	if (RootSwitcher.IsValid())
-	{
-		RootSwitcher->SetActiveWidgetIndex(0);
-	}
+	if (RootSwitcher.IsValid()) RootSwitcher->SetActiveWidgetIndex(0);
 	return FReply::Handled();
 }
 
 FReply SPresenceMainMenu::OnSelectSettingsTab(int32 TabIndex)
 {
 	ActiveTabIndex = TabIndex;
-	if (SettingsSwitcher.IsValid())
-	{
-		SettingsSwitcher->SetActiveWidgetIndex(TabIndex);
-	}
+	if (SettingsSwitcher.IsValid()) SettingsSwitcher->SetActiveWidgetIndex(TabIndex);
 	return FReply::Handled();
 }
 
@@ -479,27 +445,21 @@ void SPresenceMainMenu::ApplyMasterVolume(float InVolume, bool bSave)
 
 FSlateColor SPresenceMainMenu::GetGraphicsButtonColor(int32 QualityLevel) const
 {
-	return (ActiveGraphicsQuality == QualityLevel)
-		? PresenceMenuColors::ButtonActive
-		: PresenceMenuColors::ButtonNormal;
+	return (ActiveGraphicsQuality == QualityLevel) ? PresenceMenuColors::ButtonActive : PresenceMenuColors::ButtonNormal;
 }
 
 FSlateColor SPresenceMainMenu::GetTabButtonColor(int32 TabIndex) const
 {
-	return (ActiveTabIndex == TabIndex)
-		? PresenceMenuColors::ButtonActive
-		: PresenceMenuColors::ButtonNormal;
+	return (ActiveTabIndex == TabIndex) ? PresenceMenuColors::ButtonActive : PresenceMenuColors::ButtonNormal;
 }
 
 FText SPresenceMainMenu::GetActiveQualityStatusText() const
 {
 	static const TCHAR* Labels[] = { TEXT("Low"), TEXT("Medium"), TEXT("High"), TEXT("Very High") };
-	const int32 Index = FMath::Clamp(ActiveGraphicsQuality, 0, 3);
-	return FText::FromString(FString::Printf(TEXT("Seçili Grafik Kalitesi: %s"), Labels[Index]));
+	return FText::FromString(FString::Printf(TEXT("Current Preset: %s"), Labels[FMath::Clamp(ActiveGraphicsQuality, 0, 3)]));
 }
 
 FText SPresenceMainMenu::GetVolumeStatusText() const
 {
-	const int32 Pct = FMath::RoundToInt(MasterVolume * 100.0f);
-	return FText::FromString(FString::Printf(TEXT("Ses Seviyesi: %%%d"), Pct));
+	return FText::FromString(FString::Printf(TEXT("Master Volume: %d%%"), FMath::RoundToInt(MasterVolume * 100.0f)));
 }

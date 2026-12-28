@@ -469,7 +469,6 @@ void APresenceApartmentManager::UpdateEscapeTurnaround(float DeltaTime)
 		if (CompMusic) CompMusic->FadeOut(1.5f, 0.0f);
 		if (CompSiren) CompSiren->FadeOut(1.2f, 0.0f);
 		if (MusLoopDread) CompMusic = UGameplayStatics::SpawnSound2D(this, MusLoopDread, 0.25f);
-		if (SfxHeartbeat) CompHeartbeat = UGameplayStatics::SpawnSound2D(this, SfxHeartbeat, 0.22f);
 		if (AmbClockTick)
 		{
 			CompClockTick = UGameplayStatics::SpawnSoundAtLocation(this, AmbClockTick, FVector(685, 304, 210), FRotator::ZeroRotator, 0.30f);
@@ -706,6 +705,7 @@ void APresenceApartmentManager::UpdateShadowsAndEvents(float DeltaTime)
 				PC->SetViewTargetWithBlend(Pawn, 0.2f);
 				bPanicPulseActive = true;
 				PlaySFX2D(SfxStinger, 0.70f);
+				TriggerScareHeartbeat(18.0f);
 				if (MusTension) CompMusic = UGameplayStatics::SpawnSound2D(this, MusTension, 0.50f);
 				SetDoorState(TEXT("Door_LoopEnd"), false, false, false);
 				ShowSubtitle(TEXT("BİNANIN İÇİNE GİRDİ! Çabuk koridor sonundaki kapıya koş!"), 5.5f);
@@ -1083,6 +1083,7 @@ void APresenceApartmentManager::CheckTriggers()
 			KitchenShadowAlpha = 0.0f;
 		}
 		PlaySFXAt(SfxHeadWhisper, FVector(450.0f, 160.0f, 150.0f), 0.70f);
+		TriggerScareHeartbeat(18.0f);
 		ShowSubtitle(TEXT("Az önce mutfağa giren kimdi?!"), 5.0f);
 	}
 
@@ -1479,6 +1480,7 @@ void APresenceApartmentManager::TriggerBathroomScare()
 	if (ScareRimLight && ScareRimLight->PointLightComponent) ScareRimLight->PointLightComponent->SetIntensity(28.0f);
 
 	PlaySFX2D(SfxStinger, 0.65f);
+	TriggerScareHeartbeat(18.0f);
 	if (SeveredHeadActor) PlaySFXAt(SfxHeadWhisper, SeveredHeadActor->GetActorLocation(), 0.55f);
 
 	USoundBase* ScareTrack = MusUserScare ? MusUserScare.Get() : MusTension.Get();
@@ -1576,6 +1578,24 @@ void APresenceApartmentManager::PlaySFX2D(USoundBase* Sound, float Volume, float
 void APresenceApartmentManager::PlaySFXAt(USoundBase* Sound, const FVector& Loc, float Volume, float Pitch)
 {
 	if (Sound) UGameplayStatics::PlaySoundAtLocation(this, Sound, Loc, Volume, Pitch);
+}
+
+void APresenceApartmentManager::TriggerScareHeartbeat(float Duration)
+{
+	if (!SfxHeartbeat) return;
+	if (CompHeartbeat && CompHeartbeat->IsPlaying())
+	{
+		CompHeartbeat->Stop();
+	}
+	CompHeartbeat = UGameplayStatics::SpawnSound2D(this, SfxHeartbeat, 0.72f);
+	GetWorldTimerManager().ClearTimer(HeartbeatStopTimerHandle);
+	GetWorldTimerManager().SetTimer(HeartbeatStopTimerHandle, [this]()
+	{
+		if (CompHeartbeat && CompHeartbeat->IsPlaying())
+		{
+			CompHeartbeat->FadeOut(1.5f, 0.0f);
+		}
+	}, Duration, false);
 }
 
 void APresenceApartmentManager::ShowSubtitle(const FString& Text, float Duration)

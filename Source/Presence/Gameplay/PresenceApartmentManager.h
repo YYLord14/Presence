@@ -103,6 +103,7 @@ private:
 
 	void PlaySFX2D(USoundBase* Sound, float Volume = 1.0f, float Pitch = 1.0f);
 	void PlaySFXAt(USoundBase* Sound, const FVector& Loc, float Volume = 1.0f, float Pitch = 1.0f);
+	void TriggerScareHeartbeat(float Duration = 18.0f);
 	void HideSubtitle();
 
 	EPresenceStoryPhase Phase = EPresenceStoryPhase::Prolog_Entry;
@@ -267,4 +268,5 @@ private:
 	TSharedPtr<SWidget> SubtitleContainer;
 	FTimerHandle SubtitleTimerHandle;
 	FTimerHandle WakeTimerHandle;
+	FTimerHandle HeartbeatStopTimerHandle;
 };

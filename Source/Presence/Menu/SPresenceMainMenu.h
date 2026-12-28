@@ -1,13 +1,15 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Styling/SlateBrush.h"
 #include "Widgets/SCompoundWidget.h"
 
 class SWidgetSwitcher;
+class UTexture2D;
 
 /**
- * Pure black minimalist main menu & settings UI for PRESENCE.
- * Supports BAŞLAT, AYARLAR (Ses Ayarı + Grafik Ayarı: Low/Medium/High/Very High), and ÇIKIŞ.
+ * Main menu & settings UI for PRESENCE using the official poster image as backdrop
+ * and START / SETTINGS / EXIT buttons.
  */
 class SPresenceMainMenu : public SCompoundWidget
 {
@@ -42,15 +44,17 @@ private:
 	TSharedRef<SWidget> BuildSettingsView();
 	TSharedRef<SWidget> BuildAudioPanel();
 	TSharedRef<SWidget> BuildGraphicsPanel();
-	TSharedRef<SWidget> MakeMenuButton(const FString& Label, FOnClicked OnClicked, float Width = 280.0f);
+	TSharedRef<SWidget> MakeMenuButton(const FString& Label, FOnClicked OnClicked, float Width = 240.0f);
 
 	TWeakObjectPtr<APlayerController> OwningPlayer;
 	FName ApartmentLevelName;
 
 	TSharedPtr<SWidgetSwitcher> RootSwitcher;
 	TSharedPtr<SWidgetSwitcher> SettingsSwitcher;
+	TSharedPtr<FSlateBrush> PosterBrush;
+	TWeakObjectPtr<UTexture2D> LoadedPosterTexture;
 
-	int32 ActiveTabIndex = 0; // 0 = Ses Ayarı, 1 = Grafik Ayarı
+	int32 ActiveTabIndex = 0;
 	int32 ActiveGraphicsQuality = 2;
 	float MasterVolume = 1.0f;
 };
